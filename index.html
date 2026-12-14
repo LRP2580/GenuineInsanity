@@ -1,68 +1,57 @@
 <!DOCTYPE html>
-<!--Métadonées-->
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.8">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-<title>Essai</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorez les réserves naturelles françaises et les territoires qui les accueillent, région par région.">
+  <title>Les réserves naturelles de France et leurs gestionnaires</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<!--page web-->
 <body>
-<header>
-    <h1>Une visualiation relationnelle des données sur la gouvernance des Réserves naturelles en France</h1>
-    <p>Lorem ipsum</p>
-    <a href="#"><img src="media/R (1).png" alt="rien pour l'instant"></a>
-</header>
-<nav id="menu_principal">
-    <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="#">Les Réserves naturelles</a></li>
-        <li><a href="#">Les gestionnaires</a></li>
-        <li><a href="#">Les territoires</a></li>
-        <li><a href="#">Catalogue</a></li>
-        <li><a href="pages/Contact.html">Me contacter</a></li>
-    </ul>
-</nav>
-<main>
-    <section>
-        <article> <!-- A reformuler de façon plus humaine--> Une réserve naturelle est un territoire protégé où la conservation de la faune, de la flore, des sols, des eaux et des formations géologiques présente une importance particulière, et où les interventions humaines sont strictement encadrées pour préserver le milieu naturel. Elles existent dans plusieurs pays et s'organisent dans des cadres juridiques juridiques différents, ce site web traite exclusivement des réserves naturelles françaises (selon des modalités explictées sur la page dédiée).
-        </article>
-        <article>
-            <img src="media/quelles-sont-les-plus-belles-montagnes-de-france.jpg" alt="test"></a><br/>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-        </article>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Les réserves naturelles de France</a>
+    <p>Explorer les territoires et la gouvernance des espaces naturels protégés.</p>
+  </header>
+  <nav class="site-nav" aria-label="Navigation principale">
+    <a href="index.html" aria-current="page">Accueil</a>
+    <a href="pages/reserves_regions.html">Les régions</a>
+    <a href="pages/Contact.html">Contact</a>
+  </nav>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">France métropolitaine et outre-mer</p>
+      <h1>Les réserves naturelles, région par région</h1>
+      <p>Découvrez la diversité des territoires français et les milieux naturels qu’ils abritent. Choisissez une région pour consulter sa page dédiée.</p>
     </section>
-    <section class="hero">
-    <h1>Qui gère les réserves naturelles de France ?</h1>
-    <p>Explorer les réserves par région et par mode de gestion.</p>
-  </section>
-
-  <section id="regions">
-    <h2>Les régions</h2>
-    <div class="grille-regions">
-      <a class="carte-region" href="#">
-        <h3>Occitanie</h3>
-        <p>XX réserves</p> <!-- deviendra probablement un script à l'avenir pour être lié a une base de données SQL-->
-        <span class="badge badge--dispo">Disponible</span>
-      </a>
-      <a class="carte-region" href="#">
-        <h3>Corse</h3>
-        <p>XX réserves</p> <!-- deviendra probablement un script à l'avenir pour être lié a une base de données SQL-->
-        <span class="badge badge--dispo">Disponible</span>
-      </a>
-      <a class="carte-region" href="#">
-        <h3>Grand Est</h3>
-        <p>XX réserves</p> <!-- deviendra probablement un script à l'avenir pour être lié a une base de données SQL-->
-        <span class="badge badge--dispo">Disponible</span>
-      </a>
-    <aside>
-        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
-    </aside>
-</main>
-    <footer>
-    <p>© 2026 Mon site web. Tout droit réservé.</p>
-    <!--<ul>--> <a href="https://www.linkedin.com/in/léo-rabaud-phuong-1b5605161">Linkedin</a><!--</ul>-->
-    </footer>
+    <section id="regions" class="regions-section" aria-labelledby="regions-title">
+      <div class="section-heading">
+        <p class="eyebrow">18 régions à explorer</p>
+        <h2 id="regions-title">Choisir une région</h2>
+      </div>
+      <div class="grille-regions">
+        <a class="carte-region" href="pages/regions/auvergne-rhone-alpes.html"><span class="region-number">01</span><h3>Auvergne-Rhône-Alpes</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/bourgogne-franche-comte.html"><span class="region-number">02</span><h3>Bourgogne-Franche-Comté</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/bretagne.html"><span class="region-number">03</span><h3>Bretagne</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/centre-val-de-loire.html"><span class="region-number">04</span><h3>Centre-Val de Loire</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/corse.html"><span class="region-number">05</span><h3>Corse</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/grand-est.html"><span class="region-number">06</span><h3>Grand Est</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/hauts-de-france.html"><span class="region-number">07</span><h3>Hauts-de-France</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/ile-de-france.html"><span class="region-number">08</span><h3>Île-de-France</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/normandie.html"><span class="region-number">09</span><h3>Normandie</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/nouvelle-aquitaine.html"><span class="region-number">10</span><h3>Nouvelle-Aquitaine</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/occitanie.html"><span class="region-number">11</span><h3>Occitanie</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/pays-de-la-loire.html"><span class="region-number">12</span><h3>Pays de la Loire</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region" href="pages/regions/provence-alpes-cote-d-azur.html"><span class="region-number">13</span><h3>Provence-Alpes-Côte d’Azur</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region carte-region--outre-mer" href="pages/regions/guadeloupe.html"><span class="region-number">14</span><h3>Guadeloupe</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region carte-region--outre-mer" href="pages/regions/martinique.html"><span class="region-number">15</span><h3>Martinique</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region carte-region--outre-mer" href="pages/regions/guyane.html"><span class="region-number">16</span><h3>Guyane</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region carte-region--outre-mer" href="pages/regions/la-reunion.html"><span class="region-number">17</span><h3>La Réunion</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+        <a class="carte-region carte-region--outre-mer" href="pages/regions/mayotte.html"><span class="region-number">18</span><h3>Mayotte</h3><span class="card-link">Découvrir la région <span aria-hidden="true">→</span></span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 — Les réserves naturelles de France</p>
+  </footer>
 </body>
 </html>
